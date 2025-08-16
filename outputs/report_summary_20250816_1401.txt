@@ -1,0 +1,7 @@
+COVID-19 Global Data Tracker — Summary Report
+Generated: 2025-08-16 14:01
+
+Key Insights:
+- United States leads in % fully vaccinated at 12.1%.
+- United States has the highest total cases at 29,607,483.
+- United States has the highest case fatality rate at 1.82%.
